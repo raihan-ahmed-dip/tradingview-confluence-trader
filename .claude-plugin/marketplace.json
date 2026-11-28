@@ -1,0 +1,11 @@
+{
+  "name": "tradingview-confluence-trader",
+  "owner": { "name": "Raihan Ahmed Dip" },
+  "plugins": [
+    {
+      "name": "tradingview-confluence-trader",
+      "source": "./",
+      "description": "Multi-timeframe ICT/SMC confluence analysis for TradingView watchlists with session check, 1:3+ setups, drawn positions and alerts."
+    }
+  ]
+}
