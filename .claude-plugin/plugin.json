@@ -1,0 +1,21 @@
+{
+  "name": "tradingview-confluence-trader",
+  "version": "1.0.0",
+  "description": "Multi-timeframe ICT/SMC confluence analysis for TradingView watchlists (forex, metals, oil, indices, crypto): session check, scoring, 1:3+ setups, drawn positions and alerts.",
+  "author": {
+    "name": "Raihan Ahmed Dip"
+  },
+  "license": "MIT",
+  "keywords": [
+    "tradingview",
+    "trading",
+    "forex",
+    "gold",
+    "crypto",
+    "ict",
+    "smc",
+    "claude-skill"
+  ],
+  "homepage": "https://github.com/raihan-ahmed-dip/tradingview-confluence-trader",
+  "repository": "https://github.com/raihan-ahmed-dip/tradingview-confluence-trader"
+}
