@@ -1,0 +1,8 @@
+# Personal trading data - never publish
+trade_journal.csv
+*.csv
+# Build output
+dist/
+*.zip
+# OS files
+.DS_Store
